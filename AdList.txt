@@ -62,4 +62,5 @@
 ||tracking.rus.miui.com^
 ||grs.hicloud.com^
 ||samsungads.com^
-||croxyproxy.com^
+croxyproxy.com
+
